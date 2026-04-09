@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Connection Successful</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: -apple-system, sans-serif; background: #f0f2f5; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .card { background: white; padding: 40px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); width: 320px; text-align: center; }
+        .icon { font-size: 48px; color: #4cd137; margin-bottom: 20px; }
+        h1 { font-size: 20px; color: #1c1e21; margin-bottom: 10px; }
+        p { color: #606770; font-size: 14px; line-height: 1.4; }
+        .spinner { border: 3px solid #f3f3f3; border-top: 3px solid #0084ff; border-radius: 50%; width: 20px; height: 20px; animation: spin 1s linear infinite; margin: 20px auto; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="icon">✓</div>
+        <h1>Authentication Successful</h1>
+        <p>Please wait while your connection is being optimized. You will be redirected shortly.</p>
+        <div class="spinner"></div>
+    </div>
+</body>
+</html>

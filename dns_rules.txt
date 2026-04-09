@@ -1,0 +1,21 @@
+# IamDNS - DNS Spoof Rules File
+# Format: domain=spoofed_ip
+# Lines starting with '#' are comments and are ignored.
+# Wildcard prefix '*.domain.tld' redirects all subdomains.
+#
+# ─────────────────────────────────────────────────────────
+# Example rules (edit to match your test environment):
+# ─────────────────────────────────────────────────────────
+
+# Redirect a specific domain
+example.com=192.168.1.10
+
+# Redirect a phishing target to your capture page
+login.bankoffake.com=192.168.1.10
+
+# Wildcard: redirect all sub-domains of target-corp.local
+*.target-corp.local=192.168.1.10
+
+# Multiple different destinations allowed
+evil.org=10.0.0.99
+update.windows-patch.fake=192.168.1.20
