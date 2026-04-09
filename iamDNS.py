@@ -497,7 +497,6 @@ class ARPPoisoner:
                     verbose=False,
                 )
                 self.stats.bump("arp_sent")
-                self.stats.bump("arp_sent")
                 logger.debug(
                     "ARP poison packets sent (total: %d)",
                     self.stats.arp_sent,

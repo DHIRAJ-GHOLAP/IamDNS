@@ -175,7 +175,6 @@ def _demo_loop():
         # Bump fake counters
         if _state.stats:
             _state.stats.bump("arp_sent")
-            _state.stats.bump("arp_sent")
             _state.stats.bump("dns_intercepted")
             if is_spoof:
                 _state.stats.bump("dns_spoofed", domain)
