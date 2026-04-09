@@ -27,10 +27,10 @@ fi
 
 # Check for dependencies
 echo -e "${YELLOW}[*] Validating dependencies for root user...${RESET}"
-sudo python3 -c "import flask, flask_socketio, eventlet, scapy" 2>/dev/null
+sudo $(which python3) -c "import flask, flask_socketio, eventlet, scapy" 2>/dev/null
 if [ $? -ne 0 ]; then
     echo -e "${YELLOW}[!] Some dependencies are missing in the root environment. Installing...${RESET}"
-    sudo pip3 install -r requirements.txt --break-system-packages
+    sudo $(which python3) -m pip install -r requirements.txt --break-system-packages
 fi
 
 # Inform about port
@@ -38,4 +38,4 @@ echo -e "${GREEN}[+] Dashboard will be available at: http://localhost:5000${RESE
 
 # Run with sudo (required for Scapy raw sockets)
 echo -e "${CYAN}[*] Starting server with sudo...${RESET}"
-sudo python3 server.py --host 0.0.0.0 --port 5000
+sudo $(which python3) server.py --host 0.0.0.0 --port 5000
